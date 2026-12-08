@@ -571,20 +571,20 @@
     <p class="lead"><strong>AI 内蔵型のプレミアプロのような動画編集ソフト</strong>です。カット・テロップ・効果音・BGM・書き出しまで 1 画面で完結します。素材はすべて自分のパソコンの中だけで処理されるので、どこにもアップロードされません。</p>
 
     <div class="download">
-      <a class="btn" id="dl" href="https://github.com/takicoach/harness-editor-download/releases/download/v0.8.5/Harness-Editor-0.8.5-mac-apple-silicon.pkg">
+      <a class="btn" id="dl" href="https://github.com/takicoach/harness-editor-download/releases/download/v0.9.0/Harness-Editor-0.9.0-mac-apple-silicon.zip">
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>
         Mac アプリをダウンロード
       </a>
       <div class="specs">
-        <span>バージョン 0.8.5</span>
-        <span>約 482 MB</span>
+        <span>バージョン 0.9.0</span>
+        <span>約 494 MB</span>
         <span>Apple Silicon Mac 専用</span>
       </div>
-      <p class="dl-note">初回だけ、Mac が <span class="quote">「Apple は…検証できませんでした」</span> という確認画面を 1 回出します。<strong>そこで青い「ゴミ箱に入れる」は押さないでください。</strong>「完了」を押して、下の手順どおりシステム設定で「このまま開く」を選べば進めます。アプリは壊れていません。</p>
+      <p class="dl-note">Apple の公証を受けた署名つきのアプリです。初めて開くときに Mac が <span class="quote">「インターネットからダウンロードされたアプリケーションです。開いてもよろしいですか？」</span> と 1 回だけ確かめるので、「開く」を押してください。システム設定での操作はいりません。</p>
       <details class="fallback">
-        <summary>ターミナルが使える方へ（確認画面を 1 回も出さない方法）</summary>
+        <summary>ターミナルが使える方へ（ダウンロードから起動まで自動で行う方法）</summary>
         <div class="fallback-body">
-          <p>ターミナルに下の 1 行を貼り付けて <strong>Enter</strong> を押すと、ダウンロードからインストール・起動まで自動で終わります。確認画面は 1 回も出ません。</p>
+          <p>ターミナルに下の 1 行を貼り付けて <strong>Enter</strong> を押すと、ダウンロードからインストール・起動まで自動で終わります。</p>
           <div class="cmd">
             <pre id="installcmd">curl -fsSL https://takicoach.github.io/harness-editor-download/install.sh | bash</pre>
             <div class="cmd-bar">
@@ -599,7 +599,7 @@
 
   <section>
     <h2>インストールのしかた</h2>
-    <p class="section-note">はじめの 1 回だけ、Mac の確認画面を通す操作があります。2 回目からはアイコンをダブルクリックするだけです。</p>
+    <p class="section-note">ダウンロードして、アプリケーションフォルダへ入れるだけです。2 回目からはアイコンをダブルクリックするだけです。</p>
 
     <ol class="steps">
 
@@ -607,43 +607,33 @@
         <div class="num">1</div>
         <div class="step-body">
           <h3>ダウンロードする</h3>
-          <p>上のボタンを押すと「ダウンロード」フォルダに <span class="file">Harness-Editor-0.8.5-mac-apple-silicon.pkg</span> が入ります。482 MB あるので、回線によっては 5〜15 分かかります。終わるまでそのままお待ちください。</p>
+          <p>上のボタンを押すと「ダウンロード」フォルダに <span class="file">Harness-Editor-0.9.0-mac-apple-silicon.zip</span> が入ります。494 MB あるので、回線によっては 5〜15 分かかります。終わるまでそのままお待ちください。</p>
         </div>
       </li>
 
-      <li class="step-key">
+      <li>
         <div class="num">2</div>
         <div class="step-body">
-          <h3>ダブルクリックして「完了」を押す</h3>
-          <p>ダウンロードしたファイルをダブルクリックすると、<span class="quote">Apple は、“Harness-Editor…pkg” に…マルウェアが含まれていないことを検証できませんでした。</span> という画面が出ます。これは Apple に年間登録していない開発元のアプリに、Mac が一律で出す確認です。</p>
-
-          <div class="caution">
-            <p class="caution-head"><span>⚠</span><span>ここだけ注意</span></p>
-            <ol>
-              <li>青く光っている <strong>「ゴミ箱に入れる」は押さないでください</strong>（アプリが消えます）</li>
-              <li>その下の <strong>「完了」</strong> を押して、いったん閉じます</li>
-            </ol>
-          </div>
+          <h3>ダブルクリックして解凍する</h3>
+          <p>ダウンロードした .zip をダブルクリックすると、同じフォルダに <span class="file">Harness Editor</span> のアプリが出てきます（Safari で落とした時は、自動で解凍されていることがあります）。</p>
         </div>
       </li>
 
       <li class="step-key">
         <div class="num">3</div>
         <div class="step-body">
-          <h3>システム設定で「このまま開く」を押す</h3>
-          <p>画面左上の <strong>アップルマーク</strong> →「システム設定」→ 左側の <strong>「プライバシーとセキュリティ」</strong> を開き、下のほうまでスクロールします。</p>
-          <p><span class="quote">“Harness-Editor-0.8.5-mac-apple-silicon.pkg” は…ブロックされました</span> という行があるので、その横の <strong>「このまま開く」</strong> を押してください。Mac のパスワード（または Touch ID）を求められます。</p>
-          <p class="note-inline">この行は、手順 2 でダブルクリックした直後にだけ表示されます。見当たらないときは、もう一度ファイルをダブルクリックしてから開き直してください。</p>
+          <h3>「アプリケーション」フォルダへ入れる</h3>
+          <p>Finder の左側の <strong>「アプリケーション」</strong> へ、Harness Editor のアプリをドラッグします。前の版が入っている時は「置き換える」を選んでください（作った動画や設定は消えません）。</p>
+          <p class="note-inline">「ダウンロード」フォルダに置いたまま開くと、Mac の決まりで動きが不安定になることがあります。必ず「アプリケーション」へ移してから開いてください。</p>
         </div>
       </li>
 
       <li>
         <div class="num">4</div>
         <div class="step-body">
-          <h3>インストーラを進める</h3>
-          <p>インストーラが開いたら <strong>「続ける」→「インストール」</strong> と押します。ここでもう一度 Mac のパスワードを求められます。1〜2 分で終わります。</p>
-          <p>終わると <strong>Harness Editor が自動で開きます</strong>。初回だけ、動画の保存先として「書類」フォルダの中に <span class="file">Harness Editor / Projects</span> が作られます。</p>
-          <p>2 回目からは確認画面は出ません。Launchpad や「アプリケーション」フォルダから、普通にダブルクリックで開けます。ダウンロードした .pkg ファイルは消してかまいません。</p>
+          <h3>開いて「開く」を押す</h3>
+          <p>「アプリケーション」の Harness Editor をダブルクリックします。初回だけ <span class="quote">「インターネットからダウンロードされたアプリケーションです。開いてもよろしいですか？」</span> と出るので <strong>「開く」</strong> を押します（文言は macOS の版で少し違います）。</p>
+          <p>初回だけ、動画の保存先として「書類」フォルダの中に <span class="file">Harness Editor / Projects</span> が作られます。2 回目からは確認画面は出ません。ダウンロードした .zip は消してかまいません。</p>
         </div>
       </li>
 
@@ -698,28 +688,23 @@
 
     <div class="faq">
       <details>
-        <summary>「検証できませんでした」と出た。危ないの？</summary>
-        <p class="answer">危なくありません。Apple への年間登録（有料）をしていない開発元のアプリを、Mac がダウンロード直後に一律でブロックしているだけで、中身を調べた結果ではありません。<strong>青い「ゴミ箱に入れる」は押さず、「完了」</strong>を押してから、手順 3 のとおりシステム設定で「このまま開く」を選んでください。</p>
+        <summary>開く前に確認の画面が出た。危ないの？</summary>
+        <p class="answer">危なくありません。インターネットから入れたアプリを初めて開く時に、Mac が必ず出す確認です。このアプリは Apple の公証を受けているので、<strong>「開く」</strong>を押せば進めます。</p>
       </details>
 
       <details>
-        <summary>「ゴミ箱に入れる」を押してしまった</summary>
-        <p class="answer">ゴミ箱を開いて、.pkg ファイルを右クリック →「戻す」で元に戻せます。ゴミ箱を空にしてしまった場合は、上のボタンからもう一度ダウンロードしてください。</p>
-      </details>
-
-      <details>
-        <summary>システム設定に「このまま開く」が見当たらない</summary>
-        <p class="answer">この表示は、.pkg をダブルクリックした直後にだけ出ます。時間が経つと消えるので、<strong>もう一度 .pkg をダブルクリックして「完了」を押し、それからシステム設定を開いてください。</strong>場所は「プライバシーとセキュリティ」の下のほう、「セキュリティ」の見出しの下です。</p>
+        <summary>「開発元を検証できません」「壊れているため開けません」と出る</summary>
+        <p class="answer">0.8.5 までの配布物（.pkg）や、別の場所から手に入れたファイルの可能性があります。このページのボタンから 0.9.0 の .zip をダウンロードし直してください。それでも出る時は、表示された文をそのまま添えてご連絡ください。</p>
       </details>
 
       <details>
         <summary>ターミナルは使わないの？</summary>
-        <p class="answer">このページの手順にターミナルは出てきません。ダウンロードボタンと、システム設定の「このまま開く」だけで入ります。確認画面そのものを無くすには Apple の開発者登録（年額）での署名と公証が必要なので、対応したら改めてお知らせします。</p>
+        <p class="answer">このページの手順にターミナルは出てきません。ダウンロード・解凍・「アプリケーション」へ移す・「開く」だけで入ります。</p>
       </details>
 
       <details>
         <summary>ダウンロードが途中で止まる</summary>
-        <p class="answer">482 MB と大きいので、電波の弱い場所では止まることがあります。Wi-Fi の安定した場所で、もう一度ダウンロードし直してください。</p>
+        <p class="answer">494 MB と大きいので、電波の弱い場所では止まることがあります。Wi-Fi の安定した場所で、もう一度ダウンロードし直してください。</p>
       </details>
 
       <details>
@@ -735,7 +720,7 @@
   </section>
 
   <footer>
-    <div>Harness Editor 0.8.5 — MIT License</div>
+    <div>Harness Editor 0.9.0 — MIT License</div>
     <div>開発元: <a href="https://github.com/takicoach/harness-editor" target="_blank" rel="noopener">takicoach/harness-editor</a>（このページは配布用のビルドを置いたものです）</div>
   </footer>
 
