@@ -59,6 +59,7 @@
   :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
   .mt { background: var(--metal); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+  @media (forced-colors: active) { .mt { background: none; color: CanvasText; -webkit-text-fill-color: currentColor; } }
 
   /* ---- 上の帯（トップと同じブランド表記。リンクなし） ---- */
 
@@ -815,7 +816,9 @@
       };
       if (!setup()) { release(); return; }
 
-      var rims = targets.map(function (t) { return { t: t, ctx: t.getContext("2d"), visible: false, sized: false }; });
+      var rims = targets.map(function (t) { return { t: t, ctx: t.getContext("2d"), visible: false, sized: false }; })
+        .filter(function (r) { return !!r.ctx; });
+      if (!rims.length) { release(); return; }
       var rimOf = function (t) { for (var i = 0; i < rims.length; i++) if (rims[i].t === t) return rims[i]; return null; };
       var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
       var origin = performance.now();
@@ -858,7 +861,13 @@
         if (now - last < 1000 / FPS) return;
         last = now;
         painted = (now - origin) / 1000;
-        rims.forEach(function (r) { if (r.visible) paint(r, painted); });
+        try {
+          rims.forEach(function (r) { if (r.visible) paint(r, painted); });
+        } catch (e) {
+          /* 描画の途中で失敗したら止めて、CSS の金の表示へ戻す */
+          cancelAnimationFrame(raf); raf = 0; lost = true;
+          html.classList.remove('lm-on');
+        }
       };
       var sync = function () {
         var run = flowing() && rims.some(function (r) { return r.visible; });
